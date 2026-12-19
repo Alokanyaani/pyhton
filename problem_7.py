@@ -1,3 +1,0 @@
-a=input("Enter:- ")
-b=type(a)
-print(b)
